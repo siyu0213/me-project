@@ -42,9 +42,9 @@ function App() {
             custom={0.15}
             className="mt-10 max-w-4xl text-5xl leading-[0.95] font-black tracking-[-0.04em] uppercase sm:text-7xl lg:text-8xl"
           >
-            Bauhaus
-            <span className="block text-[#f94144]">Digital</span>
-            Atelier
+            hello,
+            <span className="block text-[#f94144]">我是</span>
+            Siyu
           </Motion.h1>
 
           <Motion.p
